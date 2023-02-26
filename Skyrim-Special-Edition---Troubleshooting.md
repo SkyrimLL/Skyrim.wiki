@@ -20,7 +20,7 @@ NPCs from Dibella Blessing, Children of the North, Sofia follower, Serana makeov
 This issue seems linked to hair mods like KS Hair Styles and/or certain versions of HDT (like Faster HDT SMP).
 
 Solutions:
-* [Download version 1.49 of Faster HDT-SMP](https://www.nexusmods.com/skyrimspecialedition/mods/57339) (version 1.49.3 is known to be causing the issue as of 2023/02/25)
+* [Download version 1.49.0 of Faster HDT-SMP](https://www.nexusmods.com/skyrimspecialedition/mods/57339) (version 1.49.3 is known to be causing the issue as of 2023/02/25)
 
 ## Solutions for various display issues with Water and ENB 
 
