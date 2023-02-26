@@ -1,6 +1,9 @@
 ## Game locks up (freezes) randomly
 
-Try this:
+Check if you are maxing out your VRAM. If you do, go easy on 2K retextures and install 1K versions instead.
+Also, cut down on draw distances if you are using DynDoLOD.
+
+If that doesn't work, try this:
 
 1. Not have GPU overclocked
 2. Turn off Vsync in ENB
