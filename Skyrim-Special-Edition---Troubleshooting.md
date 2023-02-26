@@ -1,5 +1,7 @@
 ## Game locks up (freezes) randomly
 
+Check if any scripts are throwing errors in the log and see if there is a solution. Some errors cause CTDs or freezes.
+
 Check if you are maxing out your VRAM. If you do, go easy on 2K retextures and install 1K versions instead.
 Also, cut down on draw distances if you are using DynDoLOD.
 
