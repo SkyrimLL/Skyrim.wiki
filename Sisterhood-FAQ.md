@@ -13,7 +13,7 @@ Data\textures\actors\character\FaceGenData\FaceTint\Skyrim.esm
 "000133B7.tga", "000133B0.tga",  "0001E765.tga", "00013386.tga"
 `
 
-If that doesn't help, the best way to fix that is to open the Creation Kit editor, load the mod's .esp file (check the Active file option when you select the mod), then open the Actors list, select the sisters and press Control+F4 to re-generate their face files.
+If that doesn't help, the best way to fix that is to open the Creation Kit editor, load the mod's .esp file (check the Active file option when you select the mod), then open the Actors list, select the sisters and press Control+F4 to re-generate their face files. You are looking for Hamal, Anwen, Orla and Senna.
 
 If opening the editor seems daunting, there are two easier ways around it.
 
